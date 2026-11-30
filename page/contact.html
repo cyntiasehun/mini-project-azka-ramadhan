@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./contact.css" />
+    <title>Contact Page | Azka Ramadhan</title>
+  </head>
+  <body>
+    <div class="container">
+      <!-- background -->
+      <img src="../assets/Background.png" alt="background" />
+
+      <div class="wadah">
+        <!-- navigasi bar -->
+        <nav>
+          <!-- logo -->
+          <div class="logo">
+            <h1 class="gradient">Let's Connect!</h1>
+          </div>
+          <!-- menu -->
+          <div class="menu">
+            <a href="../index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./project.html">Project</a>
+            <a href="./contact.html" class="highlight">Contact</a>
+          </div>
+        </nav>
+        <!-- main -->
+        <main>
+          <section class="kiri">
+            <div class="intro">
+              <h1 style="font-size: 64px">Get in Touch</h1>
+              <p style="text-align: justify; margin-top: 5px">
+                I'm always open to discussing new projects, creative ideas, or
+                opportunities to be part of your vision. Whether you want to
+                collaborate on a web development project, talk about design, or
+                simply say hi, my inbox is always open. Don't hesitate to drop a
+                message!
+              </p>
+            </div>
+            <div class="contact">
+              <!--  -->
+              <div class="kiri-contact">
+                <img src="../assets/envelope (1).png" alt="email" />
+                <img src="../assets/github (1).png" alt="github" />
+                <img src="../assets/linkedin (1).png" alt="linkedin" />
+              </div>
+              <!--  -->
+              <div class="kanan-contact">
+                <p>cyntiasehun@gmail.com</p>
+                <a href="https://github.com/cyntiasehun">Curch Cyntia Sehun</a>
+                <a href="https://www.linkedin.com/in/azkazr/">Azka Ramadhan</a>
+              </div>
+            </div>
+            <!--  -->
+            <p style="text-align: center; font-size: 12px">
+              &copy; 2026 Azka Ramadhan. All rights reserved.
+            </p>
+          </section>
+          <section class="kanan">
+            <div class="bungkus">
+              <h1>Send a Message</h1>
+              <form action="https://formspree.io/f/moejlbew" method="POST">
+                <input
+                  type="text"
+                  name="nama"
+                  placeholder="Your Name"
+                  required
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Your Email Address"
+                  required
+                />
+                <textarea
+                  name="pesan"
+                  id="pesan"
+                  placeholder="Your Message"
+                  required
+                ></textarea>
+                <button type="submit">Send Message</button>
+              </form>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="../main.js"></script>
+  </body>
+</html>

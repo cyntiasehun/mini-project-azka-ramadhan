@@ -1,0 +1,343 @@
+@font-face {
+  font-family: "Poppins";
+  src: url(../font/Poppins-Regular.ttf);
+}
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  color: black;
+  text-decoration: none;
+  font-family: "Poppins";
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  border: 1px solid;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+.container > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.1);
+  z-index: -1;
+  position: absolute;
+}
+.container .wadah {
+  border: 1px solid white;
+  display: flex;
+  flex-direction: column;
+  width: 92.5%;
+  height: 90%;
+  border-radius: 65px;
+  /* align-items: center; */
+  padding: 30px 55px 30px 55px;
+  /* backdrop-filter: blur(5px); */
+  box-shadow: 0px 4px 1px rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(25px);
+}
+
+.wadah nav {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+nav .menu {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+nav .menu a.highlight {
+  border: 1px solid white;
+  width: fit-content;
+  height: fit-content;
+  padding: 10px 20px 10px 20px;
+  border-radius: 12px;
+  /* background: #081f5c; */
+  background: linear-gradient(90deg, #d0e3ff, #7096d1);
+  color: #f2f0de;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 10px 10px 10px; */
+}
+.menu a.highlight:hover {
+  color: #334eac;
+  transform: scale(1.05) rotate(-3deg);
+  transition: 0.5s;
+  /* transform: rotate(-3deg); */
+}
+.menu a:hover {
+  color: #334eac;
+  transform: scale(1.05);
+  transition: 0.5s;
+}
+.logo h1.gradient {
+  border: 1px solid white;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(90deg, #f2f0de, #7096d1);
+  padding: 0px 10px 0px 10px;
+  border-radius: 10px;
+  padding: 0px 20px;
+}
+.logo h1:hover {
+  transform: scale(1.05);
+  transition: 0.5s;
+}
+
+main {
+  /* border: 1px solid; */
+  display: flex;
+  width: 100%;
+  height: 100%;
+  margin-top: 25px;
+  flex-direction: row;
+}
+main .about {
+  display: flex;
+  margin-top: 20px;
+}
+main p {
+  /* margin-top: 30px; */
+  width: 95%;
+  text-align: justify;
+}
+main p span {
+  font-weight: bold;
+}
+main section {
+  /* border: 1px solid; */
+  width: 50%;
+  height: 100%;
+}
+section.kiri {
+  display: flex;
+  flex-direction: column;
+}
+main section .gatau {
+  /* border: 1px solid; */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-evenly;
+}
+.gatau .cta {
+  /* margin-top: 25px; */
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+}
+.cta button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: 1px solid #7096d1;
+  cursor: pointer;
+  font-size: 14px;
+}
+button.contact {
+  background: linear-gradient(90deg, #7096d1, #334eac);
+  color: white;
+}
+.cta button:hover {
+  transition: 0.5s;
+  background: linear-gradient(90deg, #f2f0de, #7096d1);
+  /* border: none; */
+  transform: scale(1.05) translatey(-5px);
+}
+button img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+.bjay {
+  display: flex;
+  flex-direction: row;
+  /* border: 1px solid; */
+  gap: 10px;
+}
+.bjay .kiri-contact {
+  display: flex;
+  flex-direction: column;
+  /* border: 1px solid; */
+  gap: 20px;
+}
+.bjay .kanan-contact {
+  display: flex;
+  flex-direction: column;
+  /* border: 1px solid; */
+  gap: 20px;
+}
+section.kanan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  /* padding: 15px; */
+}
+section.kanan .section {
+  border: 1px solid white;
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  padding: 15px;
+  border-radius: 20px;
+  /* background: linear-gradient(90deg, #d0e3ff, #7096d1); */
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(25px);
+  box-shadow: 0px 4px 1px rgba(0, 0, 0, 0.1);
+}
+section.kanan .section .header {
+  /* border: 1px solid; */
+  display: flex;
+  gap: 10px;
+  /* margin-bottom: 10px; */
+}
+section.kanan .section .header img {
+  width: 32px;
+  object-fit: contain;
+}
+section.kanan .section .component {
+  /* border: 1px solid; */
+  display: flex;
+  flex-direction: column;
+  gap: 7.5px;
+  margin-top: 5px;
+  color: white;
+}
+.component .satu {
+  /* border: 1px solid; */
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.satu p {
+  width: fit-content;
+  border: 1px solid #7096d1;
+  background: white;
+  padding: 5px 20px;
+  border-radius: 12px;
+  /* gap: 10px; */
+}
+.component .dua {
+  /* border: 1px solid; */
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.dua p {
+  width: fit-content;
+  border: 1px solid #7096d1;
+  background: white;
+  padding: 5px 20px;
+  border-radius: 12px;
+  /* gap: 10px; */
+}
+section.kanan .section h3 {
+  margin-top: 20px;
+}
+
+/*  */
+@media screen and (max-width: 768px) {
+  body,
+  .container {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  /* 2. Wadah utama menyesuaikan tinggi isi konten */
+  .container .wadah {
+    border-radius: 25px;
+    height: auto;
+    min-height: 90vh;
+    margin: 20px 0;
+    padding: 30px 20px; /* Padding kiri-kanan diperkecil */
+  }
+
+  /* 3. Navigasi & Menu melipat ke tengah */
+  .wadah nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  nav .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  /* 4. Ubah layout utama menjadi Atas-Bawah (kolom) */
+  main {
+    flex-direction: column;
+    height: auto;
+    gap: 40px;
+    margin-top: 30px;
+  }
+
+  /* Sisi kiri (teks) dan kanan (card) mengambil lebar penuh */
+  main section.kiri,
+  section.kanan {
+    width: 100%;
+    height: auto;
+  }
+
+  main p {
+    width: 100%; /* Teks paragraf full 100% agar tidak ada ruang kosong */
+  }
+
+  /* 5. Penyesuaian jarak tombol dan kotak kontak di bawah teks intro */
+  main section .gatau {
+    height: auto;
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .gatau .cta {
+    flex-wrap: wrap; /* Tombol turun ke bawah jika tidak muat sejajar */
+    justify-content: center; /* Posisikan tombol di tengah */
+  }
+
+  .gatau h3 {
+    text-align: center; /* Teks "Connect it!" ke tengah */
+  }
+
+  .bjay {
+    flex-wrap: wrap;
+    justify-content: center; /* Posisikan icon kontak di tengah */
+  }
+
+  /* 6. Perlebar kotak latar Education & Skills agar pas di layar HP */
+  section.kanan .section {
+    width: 100%;
+    padding: 20px; /* Padding card sedikit dikurangi */
+  }
+
+  /* 7. Tag keahlian (Figma, HTML, dll) turun ke baris baru jika layar sempit */
+  .component .satu,
+  .component .dua {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
